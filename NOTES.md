@@ -3,7 +3,7 @@
 Counting rule used for the poster: a story is counted only when the event happened on 3 December 2026 or the specific fact shown was first reported on 3 December 2026. Claims are labelled as claims in the image.
 
 ## Counted stories (39)
-1. Ukraine: Thursday Kyiv shopping-centre strike kills 4; Kharkiv strike wounds 9; Thursday reports put the toll from Wednesday's strikes at 25.
+1. Ukraine: Thursday Kyiv shopping-centre strike kills 4; Kharkiv strike wounds 9.
 2. Kim Jong Un ends his first China state visit after the Tianjin tour and heads home.
 3. India's upper house clears bills expanding the Lok Sabha toward an 850-seat cap with a 33% women's quota; state ratification still required.
 4. WMO confirms the strongest El Niño on record; November 2026 is reported as the first month above 2°C.
@@ -46,7 +46,7 @@ Counting rule used for the poster: a story is counted only when the event happen
 ## Date check — held out of the counted stories
 - Warren Buffett died on Tuesday 1 December 2026.
 - The UN Lebanon war-crimes report was published on 1 December 2026.
-- The Kyiv 24/25 death toll concerns Wednesday strikes; only Thursday's mall strike, Kharkiv wounded, and Thursday's toll update are counted.
+- The Kyiv 24/25 death toll concerns Wednesday strikes; only Thursday's mall strike and Kharkiv wounded are counted.
 - The Mauritania boat toll of 224 was reached on 1–2 December 2026.
 - Nepal's flood-missing declaration was announced on 2 December 2026.
 - The Texas plane crash happened on Wednesday 2 December 2026.
